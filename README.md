@@ -94,5 +94,5 @@ São dois motivos, e o segundo só apareceu medindo:
 ## Publicação
 
 Pronto para GitHub Pages servindo a branch principal, na raiz. Falta só o que **não é deste
-cargo**: criar o repositório remoto, ligar o Pages e apontar o DNS de `lav.eco`. Isso é do
-`devops-infra`.
+cargo**: criar o repositório remoto, ligar o Pages e apontar o DNS de `lav.eco`. Isso sai pela skill
+`infra`.
